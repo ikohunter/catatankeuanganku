@@ -47,6 +47,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx79mveu_hrg6r",
+      "type": "expense",
+      "category": "Lainnya",
+      "title": "Sepatu Safety, DLL",
+      "amount": 321000,
+      "date": "2026-04-18",
+      "note": ""
+    },
+    {
       "id": "tx_mx79lpa9_ifb0q",
       "type": "expense",
       "category": "Hiburan & Sosial",
@@ -447,6 +456,13 @@
   "emergencyFund": [],
   "backupHistory": [],
   "notifications": [
+    {
+      "id": "notif_mx79mveu_bn08g",
+      "level": "warning",
+      "text": "Pengeluaran \"Sepatu Safety, DLL\" (Rp 321.000) dicatat.",
+      "time": "2026-12-03T08:01:14.118Z",
+      "read": false
+    },
     {
       "id": "notif_mx79lpa9_4j6xr",
       "level": "warning",
