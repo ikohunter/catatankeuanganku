@@ -46,6 +46,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx78lxly_gffnc",
+      "type": "expense",
+      "category": "Pendidikan",
+      "title": "PKL",
+      "amount": 155000,
+      "date": "2026-02-17",
+      "note": ""
+    },
+    {
       "id": "tx_mx78lenf_cby24",
       "type": "expense",
       "category": "Pendidikan",
@@ -205,6 +214,13 @@
   "emergencyFund": [],
   "backupHistory": [],
   "notifications": [
+    {
+      "id": "notif_mx78lxly_227yf",
+      "level": "warning",
+      "text": "Pengeluaran \"PKL\" (Rp 155.000) dicatat.",
+      "time": "2026-12-03T07:32:30.694Z",
+      "read": false
+    },
     {
       "id": "notif_mx78lenf_qzm9z",
       "level": "warning",
