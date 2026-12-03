@@ -47,6 +47,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx7g3d98_94zyc",
+      "type": "income",
+      "category": "Lainnya",
+      "title": "Uang dari Ibu",
+      "amount": 1000000,
+      "date": "2026-11-03",
+      "note": ""
+    },
+    {
       "id": "tx_mx7g2ixp_prqta",
       "type": "income",
       "category": "Lainnya",
@@ -1044,6 +1053,13 @@
   "emergencyFund": [],
   "backupHistory": [],
   "notifications": [
+    {
+      "id": "notif_mx7g3d98_t70js",
+      "level": "success",
+      "text": "Pemasukan \"Uang dari Ibu\" (Rp 1.000.000) dicatat.",
+      "time": "2026-12-03T11:02:01.436Z",
+      "read": false
+    },
     {
       "id": "notif_mx7g2ixp_2xvuc",
       "level": "success",
