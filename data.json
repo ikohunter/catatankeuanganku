@@ -46,6 +46,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx78mkaw_hcj8p",
+      "type": "expense",
+      "category": "Pendidikan",
+      "title": "Print dan Materai",
+      "amount": 14000,
+      "date": "2026-02-18",
+      "note": ""
+    },
+    {
       "id": "tx_mx78lxly_gffnc",
       "type": "expense",
       "category": "Pendidikan",
@@ -214,6 +223,13 @@
   "emergencyFund": [],
   "backupHistory": [],
   "notifications": [
+    {
+      "id": "notif_mx78mkaw_nylkd",
+      "level": "warning",
+      "text": "Pengeluaran \"Print dan Materai\" (Rp 14.000) dicatat.",
+      "time": "2026-12-03T07:33:00.104Z",
+      "read": false
+    },
     {
       "id": "notif_mx78lxly_227yf",
       "level": "warning",
