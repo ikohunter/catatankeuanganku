@@ -47,6 +47,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx7frrvv_jx730",
+      "type": "expense",
+      "category": "Tempat Tinggal",
+      "title": "Tisu",
+      "amount": 10000,
+      "date": "2026-10-24",
+      "note": ""
+    },
+    {
       "id": "tx_mx7frafx_ap37v",
       "type": "expense",
       "category": "Kesehatan",
@@ -1000,6 +1009,13 @@
   "emergencyFund": [],
   "backupHistory": [],
   "notifications": [
+    {
+      "id": "notif_mx7frrvv_1rmfz",
+      "level": "warning",
+      "text": "Pengeluaran \"Tisu\" (Rp 10.000) dicatat.",
+      "time": "2026-12-03T10:53:00.523Z",
+      "read": false
+    },
     {
       "id": "notif_mx7frafx_yb7ju",
       "level": "warning",
