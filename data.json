@@ -46,6 +46,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx79437t_sqsa8",
+      "type": "income",
+      "category": "Bonus",
+      "title": "THR Mbah",
+      "amount": 40000,
+      "date": "2026-03-20",
+      "note": ""
+    },
+    {
       "id": "tx_mx793d94_mn0a9",
       "type": "income",
       "category": "Gaji",
@@ -276,6 +285,13 @@
   "emergencyFund": [],
   "backupHistory": [],
   "notifications": [
+    {
+      "id": "notif_mx79437t_xthx7",
+      "level": "success",
+      "text": "Pemasukan \"THR Mbah\" (Rp 40.000) dicatat.",
+      "time": "2026-12-03T07:46:37.769Z",
+      "read": false
+    },
     {
       "id": "notif_mx793d94_roszh",
       "level": "success",
