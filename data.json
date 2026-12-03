@@ -47,6 +47,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx7edi18_gslwx",
+      "type": "expense",
+      "category": "Kuota & Langganan",
+      "title": "Wifi Rumah dan Paket Internet",
+      "amount": 582000,
+      "date": "2026-07-22",
+      "note": ""
+    },
+    {
       "id": "tx_mx7ed228_xicty",
       "type": "expense",
       "category": "Hiburan & Sosial",
@@ -661,6 +670,13 @@
   "emergencyFund": [],
   "backupHistory": [],
   "notifications": [
+    {
+      "id": "notif_mx7edi18_n2g3u",
+      "level": "warning",
+      "text": "Pengeluaran \"Wifi Rumah dan Paket Internet\" (Rp 582.000) dicatat.",
+      "time": "2026-12-03T10:13:54.956Z",
+      "read": false
+    },
     {
       "id": "notif_mx7ed228_dvjf0",
       "level": "warning",
