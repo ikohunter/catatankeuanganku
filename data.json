@@ -46,6 +46,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx78cil7_mff6p",
+      "type": "income",
+      "category": "Gaji",
+      "title": "Gaji Bapak",
+      "amount": 800000,
+      "date": "2026-02-03",
+      "note": ""
+    },
+    {
       "id": "tx_mx78c4uu_lkb37",
       "type": "income",
       "category": "Lainnya",
@@ -160,6 +169,13 @@
   "emergencyFund": [],
   "backupHistory": [],
   "notifications": [
+    {
+      "id": "notif_mx78cil7_nvwsl",
+      "level": "success",
+      "text": "Pemasukan \"Gaji Bapak\" (Rp 800.000) dicatat.",
+      "time": "2026-12-03T07:25:11.323Z",
+      "read": false
+    },
     {
       "id": "notif_mx78c4uu_i8fau",
       "level": "success",
