@@ -47,6 +47,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx7ed228_xicty",
+      "type": "expense",
+      "category": "Hiburan & Sosial",
+      "title": "Hadiah",
+      "amount": 24000,
+      "date": "2026-07-20",
+      "note": ""
+    },
+    {
       "id": "tx_mx7ecg8q_69v31",
       "type": "expense",
       "category": "Skincare & Perawatan",
@@ -652,6 +661,13 @@
   "emergencyFund": [],
   "backupHistory": [],
   "notifications": [
+    {
+      "id": "notif_mx7ed228_dvjf0",
+      "level": "warning",
+      "text": "Pengeluaran \"Hadiah\" (Rp 24.000) dicatat.",
+      "time": "2026-12-03T10:13:34.256Z",
+      "read": false
+    },
     {
       "id": "notif_mx7ecg8q_kwq5h",
       "level": "warning",
