@@ -46,6 +46,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx78yqty_yvhkd",
+      "type": "expense",
+      "category": "Transportasi",
+      "title": "Restorasi Motor",
+      "amount": 1325000,
+      "date": "2026-02-20",
+      "note": ""
+    },
+    {
       "id": "tx_mx78mztk_fhkq9",
       "type": "expense",
       "category": "Pendidikan",
@@ -230,5 +239,14 @@
   ],
   "investments": [],
   "emergencyFund": [],
-  "backupHistory": []
+  "backupHistory": [],
+  "notifications": [
+    {
+      "id": "notif_mx78yqty_0yf6l",
+      "level": "warning",
+      "text": "Pengeluaran \"Restorasi Motor\" (Rp 1.325.000) dicatat.",
+      "time": "2026-12-03T07:42:28.438Z",
+      "read": false
+    }
+  ]
 }
