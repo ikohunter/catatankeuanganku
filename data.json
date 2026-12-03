@@ -46,6 +46,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx77wf76_r683b",
+      "type": "income",
+      "category": "Lainnya",
+      "title": "Ojek Dosen",
+      "amount": 60000,
+      "date": "2026-01-12",
+      "note": ""
+    },
+    {
       "id": "tx_mx77vxew_ipm81",
       "type": "income",
       "category": "Freelance",
@@ -79,6 +88,13 @@
   "emergencyFund": [],
   "backupHistory": [],
   "notifications": [
+    {
+      "id": "notif_mx77wf76_f2mkr",
+      "level": "success",
+      "text": "Pemasukan \"Ojek Dosen\" (Rp 60.000) dicatat.",
+      "time": "2026-12-03T07:12:40.434Z",
+      "read": false
+    },
     {
       "id": "notif_mx77vxew_amujq",
       "level": "success",
