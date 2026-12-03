@@ -47,6 +47,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx79t3d0_shsc5",
+      "type": "expense",
+      "category": "Makanan & Minuman",
+      "title": "Makan dan Minum",
+      "amount": 704000,
+      "date": "2026-05-25",
+      "note": ""
+    },
+    {
       "id": "tx_mx79s2ik_vc7gi",
       "type": "income",
       "category": "Lainnya",
@@ -491,6 +500,13 @@
   "emergencyFund": [],
   "backupHistory": [],
   "notifications": [
+    {
+      "id": "notif_mx79t3d0_o7vqa",
+      "level": "warning",
+      "text": "Pengeluaran \"Makan dan Minum\" (Rp 704.000) dicatat.",
+      "time": "2026-12-03T08:06:04.356Z",
+      "read": false
+    },
     {
       "id": "notif_mx79s2ik_iq62v",
       "level": "success",
