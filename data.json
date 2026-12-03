@@ -47,6 +47,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx79wov2_itpzt",
+      "type": "expense",
+      "category": "Kesehatan",
+      "title": "Kesehatan",
+      "amount": 39000,
+      "date": "2026-05-23",
+      "note": ""
+    },
+    {
       "id": "tx_mx79vofd_b8rrn",
       "type": "expense",
       "category": "Hiburan & Sosial",
@@ -537,6 +546,13 @@
   "backupHistory": [],
   "notifications": [
     {
+      "id": "notif_mx79wov2_vchv3",
+      "level": "warning",
+      "text": "Pengeluaran \"Kesehatan\" (Rp 39.000) dicatat.",
+      "time": "2026-12-03T08:08:52.190Z",
+      "read": false
+    },
+    {
       "id": "notif_mx79vofd_t7254",
       "level": "warning",
       "text": "Pengeluaran \"Jalan Jalan\" (Rp 75.000) dicatat.",
@@ -667,13 +683,6 @@
       "level": "warning",
       "text": "Pengeluaran \"Obat dan Kebutuhan Kesehatan\" (Rp 85.000) dicatat.",
       "time": "2026-12-03T07:51:31.481Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx799p12_3u815",
-      "level": "warning",
-      "text": "Pengeluaran \"Kas dan Jalan Jalan\" (Rp 300.000) dicatat.",
-      "time": "2026-12-03T07:50:59.318Z",
       "read": false
     }
   ]
