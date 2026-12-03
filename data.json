@@ -47,6 +47,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx7evc1s_qp5vd",
+      "type": "expense",
+      "category": "Pendidikan",
+      "title": "Pendidikan",
+      "amount": 35000,
+      "date": "2026-08-29",
+      "note": ""
+    },
+    {
       "id": "tx_mx7euos6_6td7l",
       "type": "expense",
       "category": "Tempat Tinggal",
@@ -813,6 +822,13 @@
   "emergencyFund": [],
   "backupHistory": [],
   "notifications": [
+    {
+      "id": "notif_mx7evc1s_z1sij",
+      "level": "warning",
+      "text": "Pengeluaran \"Pendidikan\" (Rp 35.000) dicatat.",
+      "time": "2026-12-03T10:27:47.008Z",
+      "read": false
+    },
     {
       "id": "notif_mx7euos6_mfdao",
       "level": "warning",
