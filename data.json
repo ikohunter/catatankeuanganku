@@ -47,6 +47,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx7gnua4_47x5i",
+      "type": "expense",
+      "category": "Skincare & Perawatan",
+      "title": "Perawatan",
+      "amount": 60000,
+      "date": "2026-11-20",
+      "note": ""
+    },
+    {
       "id": "tx_mx7gloqj_ac6c5",
       "type": "expense",
       "category": "Transportasi",
@@ -1071,6 +1080,13 @@
   "emergencyFund": [],
   "backupHistory": [],
   "notifications": [
+    {
+      "id": "notif_mx7gnua4_7yzek",
+      "level": "warning",
+      "text": "Pengeluaran \"Perawatan\" (Rp 60.000) dicatat.",
+      "time": "2026-12-03T11:17:56.620Z",
+      "read": false
+    },
     {
       "id": "notif_mx7gloqj_8crl6",
       "level": "warning",
