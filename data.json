@@ -1,7 +1,7 @@
 {
   "version": 1,
   "settings": {
-    "userName": "Riko Pratama",
+    "userName": "Bang Riko",
     "userRole": "Akun Personal",
     "savingsTarget": 25000000,
     "emergencyTarget": 30000000,
@@ -230,56 +230,5 @@
   ],
   "investments": [],
   "emergencyFund": [],
-  "backupHistory": [],
-  "notifications": [
-    {
-      "id": "notif_mx78mztk_5jx7l",
-      "level": "warning",
-      "text": "Pengeluaran \"Buku\" (Rp 92.000) dicatat.",
-      "time": "2026-12-03T07:33:20.216Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx78mkaw_nylkd",
-      "level": "warning",
-      "text": "Pengeluaran \"Print dan Materai\" (Rp 14.000) dicatat.",
-      "time": "2026-12-03T07:33:00.104Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx78lxly_227yf",
-      "level": "warning",
-      "text": "Pengeluaran \"PKL\" (Rp 155.000) dicatat.",
-      "time": "2026-12-03T07:32:30.694Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx78lenf_qzm9z",
-      "level": "warning",
-      "text": "Pengeluaran \"UKT Kuliah\" (Rp 3.500.000) dicatat.",
-      "time": "2026-12-03T07:32:06.123Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx78kiyt_vxmr5",
-      "level": "warning",
-      "text": "Pengeluaran \"BPJS Ketenagakerjaan\" (Rp 60.000) dicatat.",
-      "time": "2026-12-03T07:31:25.061Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx78jal7_xyilm",
-      "level": "warning",
-      "text": "Pengeluaran \"Sedekah puasa dan Hadiah\" (Rp 125.000) dicatat.",
-      "time": "2026-12-03T07:30:27.547Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx78hxj8_xyyf9",
-      "level": "warning",
-      "text": "Pengeluaran \"Capcut\" (Rp 18.000) dicatat.",
-      "time": "2026-12-03T07:29:23.972Z",
-      "read": false
-    }
-  ]
+  "backupHistory": []
 }
