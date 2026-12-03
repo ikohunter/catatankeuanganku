@@ -47,6 +47,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx79zrrb_nf1k7",
+      "type": "income",
+      "category": "Gaji",
+      "title": "Gaji Bapak",
+      "amount": 1650000,
+      "date": "2026-06-03",
+      "note": ""
+    },
+    {
       "id": "tx_mx79zgl0_56355",
       "type": "income",
       "category": "Lainnya",
@@ -563,6 +572,13 @@
   "backupHistory": [],
   "notifications": [
     {
+      "id": "notif_mx79zrrb_27t50",
+      "level": "success",
+      "text": "Pemasukan \"Gaji Bapak\" (Rp 1.650.000) dicatat.",
+      "time": "2026-12-03T08:11:15.911Z",
+      "read": false
+    },
+    {
       "id": "notif_mx79zgl0_lkt9o",
       "level": "success",
       "text": "Pemasukan \"Dana TA\" (Rp 150.000) dicatat.",
@@ -693,13 +709,6 @@
       "level": "success",
       "text": "Pemasukan \"Gaji Bapak\" (Rp 800.000) dicatat.",
       "time": "2026-12-03T07:56:54.356Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx79cc1c_d18j0",
-      "level": "warning",
-      "text": "Pengeluaran \"Stand Hp, TWS DLL\" (Rp 711.000) dicatat.",
-      "time": "2026-12-03T07:53:02.448Z",
       "read": false
     }
   ]
