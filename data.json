@@ -47,6 +47,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx7a0bf8_xhugf",
+      "type": "income",
+      "category": "Lainnya",
+      "title": "Beasiswa KSE",
+      "amount": 750000,
+      "date": "2026-06-03",
+      "note": ""
+    },
+    {
       "id": "tx_mx79zrrb_nf1k7",
       "type": "income",
       "category": "Gaji",
@@ -572,6 +581,13 @@
   "backupHistory": [],
   "notifications": [
     {
+      "id": "notif_mx7a0bf8_xivx7",
+      "level": "success",
+      "text": "Pemasukan \"Beasiswa KSE\" (Rp 750.000) dicatat.",
+      "time": "2026-12-03T08:11:41.396Z",
+      "read": false
+    },
+    {
       "id": "notif_mx79zrrb_27t50",
       "level": "success",
       "text": "Pemasukan \"Gaji Bapak\" (Rp 1.650.000) dicatat.",
@@ -702,13 +718,6 @@
       "level": "success",
       "text": "Pemasukan \"Bank Aladin\" (Rp 102.000) dicatat.",
       "time": "2026-12-03T07:57:33.113Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx79haz8_q8xk6",
-      "level": "success",
-      "text": "Pemasukan \"Gaji Bapak\" (Rp 800.000) dicatat.",
-      "time": "2026-12-03T07:56:54.356Z",
       "read": false
     }
   ]
