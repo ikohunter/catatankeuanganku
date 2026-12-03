@@ -47,6 +47,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx7el1c9_13zn5",
+      "type": "income",
+      "category": "Freelance",
+      "title": "WCC",
+      "amount": 100000,
+      "date": "2026-08-03",
+      "note": ""
+    },
+    {
       "id": "tx_mx7ekoei_f7wc0",
       "type": "income",
       "category": "Lainnya",
@@ -732,6 +741,13 @@
   "emergencyFund": [],
   "backupHistory": [],
   "notifications": [
+    {
+      "id": "notif_mx7el1c9_zrsu0",
+      "level": "success",
+      "text": "Pemasukan \"WCC\" (Rp 100.000) dicatat.",
+      "time": "2026-12-03T10:19:46.569Z",
+      "read": false
+    },
     {
       "id": "notif_mx7ekoei_aq3lf",
       "level": "success",
