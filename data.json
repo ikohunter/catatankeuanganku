@@ -46,6 +46,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx7866wc_x7vzr",
+      "type": "expense",
+      "category": "Skincare & Perawatan",
+      "title": "Perawatan Diri",
+      "amount": 33000,
+      "date": "2026-01-15",
+      "note": ""
+    },
+    {
       "id": "tx_mx7855jd_u6diy",
       "type": "expense",
       "category": "Transportasi",
@@ -115,6 +124,13 @@
   "emergencyFund": [],
   "backupHistory": [],
   "notifications": [
+    {
+      "id": "notif_mx7866wc_k4lz2",
+      "level": "warning",
+      "text": "Pengeluaran \"Perawatan Diri\" (Rp 33.000) dicatat.",
+      "time": "2026-12-03T07:20:16.236Z",
+      "read": false
+    },
     {
       "id": "notif_mx7855jd_yenma",
       "level": "warning",
