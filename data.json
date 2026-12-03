@@ -47,6 +47,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx79kdck_sy6c4",
+      "type": "expense",
+      "category": "Transportasi",
+      "title": "Bensin dan Kendaraan",
+      "amount": 455000,
+      "date": "2026-04-20",
+      "note": ""
+    },
+    {
       "id": "tx_mx79jr91_le8yi",
       "type": "expense",
       "category": "Makanan & Minuman",
@@ -420,6 +429,13 @@
   "emergencyFund": [],
   "backupHistory": [],
   "notifications": [
+    {
+      "id": "notif_mx79kdck_7a6ci",
+      "level": "warning",
+      "text": "Pengeluaran \"Bensin dan Kendaraan\" (Rp 455.000) dicatat.",
+      "time": "2026-12-03T07:59:17.396Z",
+      "read": false
+    },
     {
       "id": "notif_mx79jr91_izbx1",
       "level": "warning",
