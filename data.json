@@ -47,6 +47,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx7a1avd_9c22j",
+      "type": "income",
+      "category": "Lainnya",
+      "title": "Uang Beasiswa",
+      "amount": 300000,
+      "date": "2026-06-03",
+      "note": ""
+    },
+    {
       "id": "tx_mx7a0r3o_thp8n",
       "type": "income",
       "category": "Freelance",
@@ -590,6 +599,13 @@
   "backupHistory": [],
   "notifications": [
     {
+      "id": "notif_mx7a1avd_y1cwi",
+      "level": "success",
+      "text": "Pemasukan \"Uang Beasiswa\" (Rp 300.000) dicatat.",
+      "time": "2026-12-03T08:12:27.337Z",
+      "read": false
+    },
+    {
       "id": "notif_mx7a0r3p_7bkil",
       "level": "success",
       "text": "Pemasukan \"Sewa Power Bank\" (Rp 30.000) dicatat.",
@@ -720,13 +736,6 @@
       "level": "success",
       "text": "Pemasukan \"Bu Jannati (PKL)\" (Rp 100.000) dicatat.",
       "time": "2026-12-03T07:58:25.799Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx79ikh9_zfj84",
-      "level": "success",
-      "text": "Pemasukan \"Sewa Drone\" (Rp 200.000) dicatat.",
-      "time": "2026-12-03T07:57:53.325Z",
       "read": false
     }
   ]
