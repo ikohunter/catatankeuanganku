@@ -47,6 +47,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx7eanbf_ts563",
+      "type": "income",
+      "category": "Gaji",
+      "title": "Gaji Bapak",
+      "amount": 352000,
+      "date": "2026-07-03",
+      "note": ""
+    },
+    {
       "id": "tx_mx7a261v_bko0r",
       "type": "expense",
       "category": "Makanan & Minuman",
@@ -608,143 +617,10 @@
   "backupHistory": [],
   "notifications": [
     {
-      "id": "notif_mx7a261v_iprnj",
-      "level": "warning",
-      "text": "Pengeluaran \"Makan dan Minum\" (Rp 1.549.000) dicatat.",
-      "time": "2026-12-03T08:13:07.747Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx7a1avd_y1cwi",
+      "id": "notif_mx7eanbf_i5kef",
       "level": "success",
-      "text": "Pemasukan \"Uang Beasiswa\" (Rp 300.000) dicatat.",
-      "time": "2026-12-03T08:12:27.337Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx7a0r3p_7bkil",
-      "level": "success",
-      "text": "Pemasukan \"Sewa Power Bank\" (Rp 30.000) dicatat.",
-      "time": "2026-12-03T08:12:01.717Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx7a0bf8_xivx7",
-      "level": "success",
-      "text": "Pemasukan \"Beasiswa KSE\" (Rp 750.000) dicatat.",
-      "time": "2026-12-03T08:11:41.396Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx79zrrb_27t50",
-      "level": "success",
-      "text": "Pemasukan \"Gaji Bapak\" (Rp 1.650.000) dicatat.",
-      "time": "2026-12-03T08:11:15.911Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx79zgl0_lkt9o",
-      "level": "success",
-      "text": "Pemasukan \"Dana TA\" (Rp 150.000) dicatat.",
-      "time": "2026-12-03T08:11:01.428Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx79wov2_vchv3",
-      "level": "warning",
-      "text": "Pengeluaran \"Kesehatan\" (Rp 39.000) dicatat.",
-      "time": "2026-12-03T08:08:52.190Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx79vofd_t7254",
-      "level": "warning",
-      "text": "Pengeluaran \"Jalan Jalan\" (Rp 75.000) dicatat.",
-      "time": "2026-12-03T08:08:04.969Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx79uwx1_eqfac",
-      "level": "warning",
-      "text": "Pengeluaran \"Internet\" (Rp 150.000) dicatat.",
-      "time": "2026-12-03T08:07:29.317Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx79u6wh_zgyys",
-      "level": "warning",
-      "text": "Pengeluaran \"Perawatan\" (Rp 155.000) dicatat.",
-      "time": "2026-12-03T08:06:55.601Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx79towb_693ri",
-      "level": "warning",
-      "text": "Pengeluaran \"Bensin dan Kendaraan\" (Rp 355.000) dicatat.",
-      "time": "2026-12-03T08:06:32.267Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx79t3d0_o7vqa",
-      "level": "warning",
-      "text": "Pengeluaran \"Makan dan Minum\" (Rp 704.000) dicatat.",
-      "time": "2026-12-03T08:06:04.356Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx79s2ik_iq62v",
-      "level": "success",
-      "text": "Pemasukan \"Beasiswa Unggulan KSE\" (Rp 1.500.000) dicatat.",
-      "time": "2026-12-03T08:05:16.604Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx79pl8o_e0308",
-      "level": "success",
-      "text": "Pemasukan \"Gaji Bapak\" (Rp 800.000) dicatat.",
-      "time": "2026-12-03T08:03:20.904Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx79pc3a_wtba8",
-      "level": "success",
-      "text": "Pemasukan \"Beasiswa KSE\" (Rp 750.000) dicatat.",
-      "time": "2026-12-03T08:03:09.046Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx79mveu_bn08g",
-      "level": "warning",
-      "text": "Pengeluaran \"Sepatu Safety, DLL\" (Rp 321.000) dicatat.",
-      "time": "2026-12-03T08:01:14.118Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx79lpa9_4j6xr",
-      "level": "warning",
-      "text": "Pengeluaran \"Urunan\" (Rp 15.000) dicatat.",
-      "time": "2026-12-03T08:00:19.521Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx79kzh4_j8j1v",
-      "level": "warning",
-      "text": "Pengeluaran \"Perawatan\" (Rp 124.000) dicatat.",
-      "time": "2026-12-03T07:59:46.072Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx79kdck_7a6ci",
-      "level": "warning",
-      "text": "Pengeluaran \"Bensin dan Kendaraan\" (Rp 455.000) dicatat.",
-      "time": "2026-12-03T07:59:17.396Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx79jr91_izbx1",
-      "level": "warning",
-      "text": "Pengeluaran \"Makan dan Minum\" (Rp 646.000) dicatat.",
-      "time": "2026-12-03T07:58:48.757Z",
+      "text": "Pemasukan \"Gaji Bapak\" (Rp 352.000) dicatat.",
+      "time": "2026-12-03T10:11:41.835Z",
       "read": false
     }
   ]
