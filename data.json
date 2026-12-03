@@ -49,14 +49,5 @@
   "savings": [],
   "investments": [],
   "emergencyFund": [],
-  "notifications": [
-    {
-      "id": "notif_welcome",
-      "level": "success",
-      "text": "Selamat datang di FinGrow! Catat transaksi pertamamu hari ini.",
-      "time": "2026-12-02T15:10:21.461Z",
-      "read": false
-    }
-  ],
   "backupHistory": []
 }
