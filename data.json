@@ -137,80 +137,17 @@
     }
   ],
   "budgets": {},
-  "savings": [],
+  "savings": [
+    {
+      "id": "sav_mx789mf4_vdvhf",
+      "type": "deposit",
+      "date": "2026-12-26",
+      "title": "Tabungan Januari",
+      "amount": 400000,
+      "note": ""
+    }
+  ],
   "investments": [],
   "emergencyFund": [],
-  "backupHistory": [],
-  "notifications": [
-    {
-      "id": "notif_mx787cja_1dbeh",
-      "level": "warning",
-      "text": "Pengeluaran \"Obat dan Kebutuhan Kesehatan\" (Rp 91.000) dicatat.",
-      "time": "2026-12-03T07:21:10.198Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx786rst_0h17b",
-      "level": "warning",
-      "text": "Pengeluaran \"Kas dan Kegiatan sosial\" (Rp 29.000) dicatat.",
-      "time": "2026-12-03T07:20:43.325Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx7866wc_k4lz2",
-      "level": "warning",
-      "text": "Pengeluaran \"Perawatan Diri\" (Rp 33.000) dicatat.",
-      "time": "2026-12-03T07:20:16.236Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx7855jd_yenma",
-      "level": "warning",
-      "text": "Pengeluaran \"Bensin dan Kendaraan\" (Rp 80.000) dicatat.",
-      "time": "2026-12-03T07:19:27.817Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx783sj5_g8p0z",
-      "level": "warning",
-      "text": "Pengeluaran \"Makan dan Minum\" (Rp 279.000) dicatat.",
-      "time": "2026-12-03T07:18:24.305Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx77wxfp_jalbw",
-      "level": "success",
-      "text": "Pemasukan \"Sewa Drone\" (Rp 275.000) dicatat.",
-      "time": "2026-12-03T07:13:04.069Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx77wf76_f2mkr",
-      "level": "success",
-      "text": "Pemasukan \"Ojek Dosen\" (Rp 60.000) dicatat.",
-      "time": "2026-12-03T07:12:40.434Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx77vxew_amujq",
-      "level": "success",
-      "text": "Pemasukan \"Sewa Drone\" (Rp 240.000) dicatat.",
-      "time": "2026-12-03T07:12:17.384Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx77v70h_jw308",
-      "level": "success",
-      "text": "Pemasukan \"Beasiswa KSE\" (Rp 750.000) dicatat.",
-      "time": "2026-12-03T07:11:43.169Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx77uka3_7oiya",
-      "level": "success",
-      "text": "Pemasukan \"Gaji Bapak\" (Rp 1.400.000) dicatat.",
-      "time": "2026-12-03T07:11:13.707Z",
-      "read": false
-    }
-  ]
+  "backupHistory": []
 }
