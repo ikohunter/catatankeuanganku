@@ -46,6 +46,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx795804_2ffo9",
+      "type": "income",
+      "category": "Bonus",
+      "title": "THR Mas Chandra dan Mba Mudrik",
+      "amount": 200000,
+      "date": "2026-03-21",
+      "note": ""
+    },
+    {
       "id": "tx_mx794koi_w2riw",
       "type": "income",
       "category": "Bonus",
@@ -294,6 +303,13 @@
   "emergencyFund": [],
   "backupHistory": [],
   "notifications": [
+    {
+      "id": "notif_mx795804_7e1z1",
+      "level": "success",
+      "text": "Pemasukan \"THR Mas Chandra dan Mba Mudrik\" (Rp 200.000) dicatat.",
+      "time": "2026-12-03T07:47:30.628Z",
+      "read": false
+    },
     {
       "id": "notif_mx794koi_7a5y3",
       "level": "success",
