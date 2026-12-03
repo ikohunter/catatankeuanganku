@@ -47,6 +47,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx7ez85a_ab2c3",
+      "type": "income",
+      "category": "Lainnya",
+      "title": "WCC",
+      "amount": 100000,
+      "date": "2026-09-03",
+      "note": ""
+    },
+    {
       "id": "tx_mx7eyxak_xt1wn",
       "type": "income",
       "category": "Lainnya",
@@ -848,6 +857,13 @@
   "emergencyFund": [],
   "backupHistory": [],
   "notifications": [
+    {
+      "id": "notif_mx7ez85a_pf571",
+      "level": "success",
+      "text": "Pemasukan \"WCC\" (Rp 100.000) dicatat.",
+      "time": "2026-12-03T10:30:48.574Z",
+      "read": false
+    },
     {
       "id": "notif_mx7eyxak_wt9gp",
       "level": "success",
