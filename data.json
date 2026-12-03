@@ -46,6 +46,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx78kiyt_wgz9i",
+      "type": "expense",
+      "category": "Kesehatan",
+      "title": "BPJS Ketenagakerjaan",
+      "amount": 60000,
+      "date": "2026-02-21",
+      "note": ""
+    },
+    {
       "id": "tx_mx78jal7_0jq4f",
       "type": "expense",
       "category": "Hiburan & Sosial",
@@ -187,6 +196,13 @@
   "emergencyFund": [],
   "backupHistory": [],
   "notifications": [
+    {
+      "id": "notif_mx78kiyt_vxmr5",
+      "level": "warning",
+      "text": "Pengeluaran \"BPJS Ketenagakerjaan\" (Rp 60.000) dicatat.",
+      "time": "2026-12-03T07:31:25.061Z",
+      "read": false
+    },
     {
       "id": "notif_mx78jal7_xyilm",
       "level": "warning",
