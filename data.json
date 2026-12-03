@@ -47,6 +47,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx7eerjb_61zrn",
+      "type": "expense",
+      "category": "Tempat Tinggal",
+      "title": "Kosan DLL",
+      "amount": 921500,
+      "date": "2026-07-20",
+      "note": ""
+    },
+    {
       "id": "tx_mx7ee2pc_3q5d6",
       "type": "expense",
       "category": "Hiburan & Sosial",
@@ -679,6 +688,13 @@
   "emergencyFund": [],
   "backupHistory": [],
   "notifications": [
+    {
+      "id": "notif_mx7eerjb_g9hks",
+      "level": "warning",
+      "text": "Pengeluaran \"Kosan DLL\" (Rp 921.500) dicatat.",
+      "time": "2026-12-03T10:14:53.927Z",
+      "read": false
+    },
     {
       "id": "notif_mx7ee2pc_7jkw2",
       "level": "warning",
