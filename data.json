@@ -47,6 +47,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx79j9jb_ma1bn",
+      "type": "income",
+      "category": "Bonus",
+      "title": "Bu Jannati (PKL)",
+      "amount": 100000,
+      "date": "2026-04-10",
+      "note": ""
+    },
+    {
       "id": "tx_mx79ikh9_x7bmx",
       "type": "income",
       "category": "Freelance",
@@ -402,6 +411,13 @@
   "emergencyFund": [],
   "backupHistory": [],
   "notifications": [
+    {
+      "id": "notif_mx79j9jb_vsh8o",
+      "level": "success",
+      "text": "Pemasukan \"Bu Jannati (PKL)\" (Rp 100.000) dicatat.",
+      "time": "2026-12-03T07:58:25.799Z",
+      "read": false
+    },
     {
       "id": "notif_mx79ikh9_zfj84",
       "level": "success",
