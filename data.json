@@ -47,6 +47,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx7fk8f5_soil3",
+      "type": "expense",
+      "category": "Hiburan & Sosial",
+      "title": "Hiburan",
+      "amount": 328000,
+      "date": "2026-09-18",
+      "note": ""
+    },
+    {
       "id": "tx_mx7fjovn_ut2bc",
       "type": "expense",
       "category": "Kuota & Langganan",
@@ -893,6 +902,13 @@
   "emergencyFund": [],
   "backupHistory": [],
   "notifications": [
+    {
+      "id": "notif_mx7fk8f5_1vnt4",
+      "level": "warning",
+      "text": "Pengeluaran \"Hiburan\" (Rp 328.000) dicatat.",
+      "time": "2026-12-03T10:47:08.705Z",
+      "read": false
+    },
     {
       "id": "notif_mx7fjovn_p6sv0",
       "level": "warning",
