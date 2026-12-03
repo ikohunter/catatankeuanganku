@@ -47,6 +47,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx79lpa9_ifb0q",
+      "type": "expense",
+      "category": "Hiburan & Sosial",
+      "title": "Urunan",
+      "amount": 15000,
+      "date": "2026-04-10",
+      "note": ""
+    },
+    {
       "id": "tx_mx79kzh4_bmdho",
       "type": "expense",
       "category": "Skincare & Perawatan",
@@ -438,6 +447,13 @@
   "emergencyFund": [],
   "backupHistory": [],
   "notifications": [
+    {
+      "id": "notif_mx79lpa9_4j6xr",
+      "level": "warning",
+      "text": "Pengeluaran \"Urunan\" (Rp 15.000) dicatat.",
+      "time": "2026-12-03T08:00:19.521Z",
+      "read": false
+    },
     {
       "id": "notif_mx79kzh4_j8j1v",
       "level": "warning",
