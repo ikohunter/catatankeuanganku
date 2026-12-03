@@ -46,6 +46,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx794koi_w2riw",
+      "type": "income",
+      "category": "Bonus",
+      "title": "THR Bude",
+      "amount": 100000,
+      "date": "2026-03-20",
+      "note": ""
+    },
+    {
       "id": "tx_mx79437t_sqsa8",
       "type": "income",
       "category": "Bonus",
@@ -285,6 +294,13 @@
   "emergencyFund": [],
   "backupHistory": [],
   "notifications": [
+    {
+      "id": "notif_mx794koi_7a5y3",
+      "level": "success",
+      "text": "Pemasukan \"THR Bude\" (Rp 100.000) dicatat.",
+      "time": "2026-12-03T07:47:00.402Z",
+      "read": false
+    },
     {
       "id": "notif_mx79437t_xthx7",
       "level": "success",
