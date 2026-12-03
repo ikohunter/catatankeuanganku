@@ -770,6 +770,14 @@
   "budgets": {},
   "savings": [
     {
+      "id": "sav_mx7ewbpu_411sp",
+      "type": "deposit",
+      "date": "2026-08-14",
+      "title": "Tabungan Rutin",
+      "amount": 300000,
+      "note": ""
+    },
+    {
       "id": "sav_mx7egcbo_a62yw",
       "type": "deposit",
       "date": "2026-07-03",
