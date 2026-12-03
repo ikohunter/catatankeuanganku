@@ -44,10 +44,29 @@
       "Crypto"
     ]
   },
-  "transactions": [],
+  "transactions": [
+    {
+      "id": "tx_mx77uka3_vyj2p",
+      "type": "income",
+      "category": "Gaji",
+      "title": "Gaji Bapak",
+      "amount": 1400000,
+      "date": "2026-01-03",
+      "note": ""
+    }
+  ],
   "budgets": {},
   "savings": [],
   "investments": [],
   "emergencyFund": [],
-  "backupHistory": []
+  "backupHistory": [],
+  "notifications": [
+    {
+      "id": "notif_mx77uka3_7oiya",
+      "level": "success",
+      "text": "Pemasukan \"Gaji Bapak\" (Rp 1.400.000) dicatat.",
+      "time": "2026-12-03T07:11:13.707Z",
+      "read": false
+    }
+  ]
 }
