@@ -47,6 +47,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx7h2txo_lu4j0",
+      "type": "expense",
+      "category": "Tempat Tinggal",
+      "title": "Kosan Lampung Tengah",
+      "amount": 500000,
+      "date": "2026-11-16",
+      "note": ""
+    },
+    {
       "id": "tx_mx7gq0ne_k6xs5",
       "type": "expense",
       "category": "Kesehatan",
@@ -1098,6 +1107,13 @@
   "emergencyFund": [],
   "backupHistory": [],
   "notifications": [
+    {
+      "id": "notif_mx7h2txo_xih7v",
+      "level": "warning",
+      "text": "Pengeluaran \"Kosan Lampung Tengah\" (Rp 500.000) dicatat.",
+      "time": "2026-12-03T11:29:36.012Z",
+      "read": false
+    },
     {
       "id": "notif_mx7gq0ne_zw815",
       "level": "warning",
