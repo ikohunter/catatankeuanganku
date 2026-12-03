@@ -47,6 +47,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx79pc3a_b5gha",
+      "type": "income",
+      "category": "Lainnya",
+      "title": "Beasiswa KSE",
+      "amount": 750000,
+      "date": "2026-05-03",
+      "note": ""
+    },
+    {
       "id": "tx_mx79mveu_hrg6r",
       "type": "expense",
       "category": "Lainnya",
@@ -464,6 +473,13 @@
   "emergencyFund": [],
   "backupHistory": [],
   "notifications": [
+    {
+      "id": "notif_mx79pc3a_wtba8",
+      "level": "success",
+      "text": "Pemasukan \"Beasiswa KSE\" (Rp 750.000) dicatat.",
+      "time": "2026-12-03T08:03:09.046Z",
+      "read": false
+    },
     {
       "id": "notif_mx79mveu_bn08g",
       "level": "warning",
