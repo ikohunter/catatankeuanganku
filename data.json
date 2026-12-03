@@ -47,6 +47,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx79cc1c_orvv7",
+      "type": "expense",
+      "category": "Lainnya",
+      "title": "Stand Hp, TWS DLL",
+      "amount": 711000,
+      "date": "2026-03-20",
+      "note": ""
+    },
+    {
       "id": "tx_mx79aduh_l05ai",
       "type": "expense",
       "category": "Kesehatan",
@@ -358,6 +367,13 @@
   "emergencyFund": [],
   "backupHistory": [],
   "notifications": [
+    {
+      "id": "notif_mx79cc1c_d18j0",
+      "level": "warning",
+      "text": "Pengeluaran \"Stand Hp, TWS DLL\" (Rp 711.000) dicatat.",
+      "time": "2026-12-03T07:53:02.448Z",
+      "read": false
+    },
     {
       "id": "notif_mx79aduh_21s87",
       "level": "warning",
