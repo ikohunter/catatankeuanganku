@@ -46,6 +46,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx78lenf_cby24",
+      "type": "expense",
+      "category": "Pendidikan",
+      "title": "UKT Kuliah",
+      "amount": 3500000,
+      "date": "2026-02-16",
+      "note": ""
+    },
+    {
       "id": "tx_mx78kiyt_wgz9i",
       "type": "expense",
       "category": "Kesehatan",
@@ -196,6 +205,13 @@
   "emergencyFund": [],
   "backupHistory": [],
   "notifications": [
+    {
+      "id": "notif_mx78lenf_qzm9z",
+      "level": "warning",
+      "text": "Pengeluaran \"UKT Kuliah\" (Rp 3.500.000) dicatat.",
+      "time": "2026-12-03T07:32:06.123Z",
+      "read": false
+    },
     {
       "id": "notif_mx78kiyt_vxmr5",
       "level": "warning",
