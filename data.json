@@ -47,6 +47,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx7fn0ex_wu9eq",
+      "type": "income",
+      "category": "Lainnya",
+      "title": "Shopee Food",
+      "amount": 105000,
+      "date": "2026-10-03",
+      "note": ""
+    },
+    {
       "id": "tx_mx7fmkgx_slcmh",
       "type": "income",
       "category": "Lainnya",
@@ -937,6 +946,13 @@
   "emergencyFund": [],
   "backupHistory": [],
   "notifications": [
+    {
+      "id": "notif_mx7fn0ex_bq544",
+      "level": "success",
+      "text": "Pemasukan \"Shopee Food\" (Rp 105.000) dicatat.",
+      "time": "2026-12-03T10:49:18.297Z",
+      "read": false
+    },
     {
       "id": "notif_mx7fmkgx_zrzwz",
       "level": "success",
