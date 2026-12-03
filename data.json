@@ -47,6 +47,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx7gq0ne_k6xs5",
+      "type": "expense",
+      "category": "Kesehatan",
+      "title": "Obat dan Kebutuhan Kesehatan",
+      "amount": 27000,
+      "date": "2026-11-20",
+      "note": ""
+    },
+    {
       "id": "tx_mx7goffc_f6nnw",
       "type": "expense",
       "category": "Kuota & Langganan",
@@ -1089,6 +1098,13 @@
   "emergencyFund": [],
   "backupHistory": [],
   "notifications": [
+    {
+      "id": "notif_mx7gq0ne_zw815",
+      "level": "warning",
+      "text": "Pengeluaran \"Obat dan Kebutuhan Kesehatan\" (Rp 27.000) dicatat.",
+      "time": "2026-12-03T11:19:38.187Z",
+      "read": false
+    },
     {
       "id": "notif_mx7goffc_2rzcn",
       "level": "warning",
