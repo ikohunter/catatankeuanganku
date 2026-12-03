@@ -47,6 +47,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx79towb_yf37h",
+      "type": "expense",
+      "category": "Transportasi",
+      "title": "Bensin dan Kendaraan",
+      "amount": 355000,
+      "date": "2026-05-15",
+      "note": ""
+    },
+    {
       "id": "tx_mx79t3d0_shsc5",
       "type": "expense",
       "category": "Makanan & Minuman",
@@ -501,6 +510,13 @@
   "backupHistory": [],
   "notifications": [
     {
+      "id": "notif_mx79towb_693ri",
+      "level": "warning",
+      "text": "Pengeluaran \"Bensin dan Kendaraan\" (Rp 355.000) dicatat.",
+      "time": "2026-12-03T08:06:32.267Z",
+      "read": false
+    },
+    {
       "id": "notif_mx79t3d0_o7vqa",
       "level": "warning",
       "text": "Pengeluaran \"Makan dan Minum\" (Rp 704.000) dicatat.",
@@ -631,13 +647,6 @@
       "level": "warning",
       "text": "Pengeluaran \"Bensin dan Kendaraan\" (Rp 185.000) dicatat.",
       "time": "2026-12-03T07:49:24.679Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx7976ru_n7j2t",
-      "level": "warning",
-      "text": "Pengeluaran \"Makan dan Minum\" (Rp 514.000) dicatat.",
-      "time": "2026-12-03T07:49:02.346Z",
       "read": false
     }
   ]
