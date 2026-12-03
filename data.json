@@ -47,6 +47,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx79vofd_b8rrn",
+      "type": "expense",
+      "category": "Hiburan & Sosial",
+      "title": "Jalan Jalan",
+      "amount": 75000,
+      "date": "2026-05-23",
+      "note": ""
+    },
+    {
       "id": "tx_mx79uwx1_e22z2",
       "type": "expense",
       "category": "Kuota & Langganan",
@@ -528,6 +537,13 @@
   "backupHistory": [],
   "notifications": [
     {
+      "id": "notif_mx79vofd_t7254",
+      "level": "warning",
+      "text": "Pengeluaran \"Jalan Jalan\" (Rp 75.000) dicatat.",
+      "time": "2026-12-03T08:08:04.969Z",
+      "read": false
+    },
+    {
       "id": "notif_mx79uwx1_eqfac",
       "level": "warning",
       "text": "Pengeluaran \"Internet\" (Rp 150.000) dicatat.",
@@ -658,13 +674,6 @@
       "level": "warning",
       "text": "Pengeluaran \"Kas dan Jalan Jalan\" (Rp 300.000) dicatat.",
       "time": "2026-12-03T07:50:59.318Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx798wxe_v5uqz",
-      "level": "warning",
-      "text": "Pengeluaran \"Wifi Rumah dan Paket Internet\" (Rp 410.000) dicatat.",
-      "time": "2026-12-03T07:50:22.898Z",
       "read": false
     }
   ]
