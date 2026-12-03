@@ -46,6 +46,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx78mztk_fhkq9",
+      "type": "expense",
+      "category": "Pendidikan",
+      "title": "Buku",
+      "amount": 92000,
+      "date": "2026-02-23",
+      "note": ""
+    },
+    {
       "id": "tx_mx78mkaw_hcj8p",
       "type": "expense",
       "category": "Pendidikan",
@@ -223,6 +232,13 @@
   "emergencyFund": [],
   "backupHistory": [],
   "notifications": [
+    {
+      "id": "notif_mx78mztk_5jx7l",
+      "level": "warning",
+      "text": "Pengeluaran \"Buku\" (Rp 92.000) dicatat.",
+      "time": "2026-12-03T07:33:20.216Z",
+      "read": false
+    },
     {
       "id": "notif_mx78mkaw_nylkd",
       "level": "warning",
