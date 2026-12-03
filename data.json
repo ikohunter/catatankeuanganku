@@ -47,6 +47,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx7eyxak_xt1wn",
+      "type": "income",
+      "category": "Lainnya",
+      "title": "Uang dari Ibu untuk wisuda",
+      "amount": 1700000,
+      "date": "2026-09-03",
+      "note": ""
+    },
+    {
       "id": "tx_mx7ey89m_e8pxr",
       "type": "income",
       "category": "Gaji",
@@ -839,6 +848,13 @@
   "emergencyFund": [],
   "backupHistory": [],
   "notifications": [
+    {
+      "id": "notif_mx7eyxak_wt9gp",
+      "level": "success",
+      "text": "Pemasukan \"Uang dari Ibu untuk wisuda\" (Rp 1.700.000) dicatat.",
+      "time": "2026-12-03T10:30:34.508Z",
+      "read": false
+    },
     {
       "id": "notif_mx7ey89m_nnmar",
       "level": "success",
