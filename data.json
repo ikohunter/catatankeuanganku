@@ -46,6 +46,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx77wxfp_y6yg3",
+      "type": "income",
+      "category": "Freelance",
+      "title": "Sewa Drone",
+      "amount": 275000,
+      "date": "2026-01-24",
+      "note": ""
+    },
+    {
       "id": "tx_mx77wf76_r683b",
       "type": "income",
       "category": "Lainnya",
@@ -88,6 +97,13 @@
   "emergencyFund": [],
   "backupHistory": [],
   "notifications": [
+    {
+      "id": "notif_mx77wxfp_jalbw",
+      "level": "success",
+      "text": "Pemasukan \"Sewa Drone\" (Rp 275.000) dicatat.",
+      "time": "2026-12-03T07:13:04.069Z",
+      "read": false
+    },
     {
       "id": "notif_mx77wf76_f2mkr",
       "level": "success",
