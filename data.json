@@ -47,6 +47,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx79s2ik_vc7gi",
+      "type": "income",
+      "category": "Lainnya",
+      "title": "Beasiswa Unggulan KSE",
+      "amount": 1500000,
+      "date": "2026-05-03",
+      "note": ""
+    },
+    {
       "id": "tx_mx79pl8o_xynun",
       "type": "income",
       "category": "Gaji",
@@ -482,6 +491,13 @@
   "emergencyFund": [],
   "backupHistory": [],
   "notifications": [
+    {
+      "id": "notif_mx79s2ik_iq62v",
+      "level": "success",
+      "text": "Pemasukan \"Beasiswa Unggulan KSE\" (Rp 1.500.000) dicatat.",
+      "time": "2026-12-03T08:05:16.604Z",
+      "read": false
+    },
     {
       "id": "notif_mx79pl8o_e0308",
       "level": "success",
