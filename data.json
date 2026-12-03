@@ -46,6 +46,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx786rst_b7qwy",
+      "type": "expense",
+      "category": "Hiburan & Sosial",
+      "title": "Kas dan Kegiatan sosial",
+      "amount": 29000,
+      "date": "2026-01-17",
+      "note": ""
+    },
+    {
       "id": "tx_mx7866wc_x7vzr",
       "type": "expense",
       "category": "Skincare & Perawatan",
@@ -124,6 +133,13 @@
   "emergencyFund": [],
   "backupHistory": [],
   "notifications": [
+    {
+      "id": "notif_mx786rst_0h17b",
+      "level": "warning",
+      "text": "Pengeluaran \"Kas dan Kegiatan sosial\" (Rp 29.000) dicatat.",
+      "time": "2026-12-03T07:20:43.325Z",
+      "read": false
+    },
     {
       "id": "notif_mx7866wc_k4lz2",
       "level": "warning",
