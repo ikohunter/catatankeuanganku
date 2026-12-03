@@ -47,6 +47,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx7euos6_6td7l",
+      "type": "expense",
+      "category": "Tempat Tinggal",
+      "title": "Perlengkapan Kosan",
+      "amount": 341000,
+      "date": "2026-08-03",
+      "note": ""
+    },
+    {
       "id": "tx_mx7etoum_8g51p",
       "type": "expense",
       "category": "Hiburan & Sosial",
@@ -804,6 +813,13 @@
   "emergencyFund": [],
   "backupHistory": [],
   "notifications": [
+    {
+      "id": "notif_mx7euos6_mfdao",
+      "level": "warning",
+      "text": "Pengeluaran \"Perlengkapan Kosan\" (Rp 341.000) dicatat.",
+      "time": "2026-12-03T10:27:16.854Z",
+      "read": false
+    },
     {
       "id": "notif_mx7etoum_3uop1",
       "level": "warning",
