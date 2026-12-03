@@ -47,6 +47,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx7g00q2_998fu",
+      "type": "income",
+      "category": "Gaji",
+      "title": "Gaji Bapak",
+      "amount": 800000,
+      "date": "2026-11-03",
+      "note": ""
+    },
+    {
       "id": "tx_mx7fs9lx_a50nq",
       "type": "expense",
       "category": "Pendidikan",
@@ -1027,115 +1036,10 @@
   "backupHistory": [],
   "notifications": [
     {
-      "id": "notif_mx7fs9lx_ttglz",
-      "level": "warning",
-      "text": "Pengeluaran \"E-Materai\" (Rp 11.000) dicatat.",
-      "time": "2026-12-03T10:53:23.493Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx7frrvv_1rmfz",
-      "level": "warning",
-      "text": "Pengeluaran \"Tisu\" (Rp 10.000) dicatat.",
-      "time": "2026-12-03T10:53:00.523Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx7frafx_yb7ju",
-      "level": "warning",
-      "text": "Pengeluaran \"Obat dan Kebutuhan Kesehatan\" (Rp 48.000) dicatat.",
-      "time": "2026-12-03T10:52:37.917Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx7fqoow_ho4lf",
-      "level": "warning",
-      "text": "Pengeluaran \"Hiburan dan Beli peralatan shopeefood\" (Rp 410.000) dicatat.",
-      "time": "2026-12-03T10:52:09.728Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx7fpemt_02c38",
-      "level": "warning",
-      "text": "Pengeluaran \"Wifi Rumah dan Paket Internet\" (Rp 437.000) dicatat.",
-      "time": "2026-12-03T10:51:10.037Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx7fod60_7uhgy",
-      "level": "warning",
-      "text": "Pengeluaran \"Perawatan\" (Rp 80.000) dicatat.",
-      "time": "2026-12-03T10:50:21.480Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx7fnyp6_bps18",
-      "level": "warning",
-      "text": "Pengeluaran \"Bensin dan Kendaraan\" (Rp 345.000) dicatat.",
-      "time": "2026-12-03T10:50:02.730Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx7fnkbx_sp0y5",
-      "level": "warning",
-      "text": "Pengeluaran \"Makan dan Minum\" (Rp 835.000) dicatat.",
-      "time": "2026-12-03T10:49:44.109Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx7fn0ex_bq544",
-      "level": "success",
-      "text": "Pemasukan \"Shopee Food\" (Rp 105.000) dicatat.",
-      "time": "2026-12-03T10:49:18.297Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx7fmkgx_zrzwz",
-      "level": "success",
-      "text": "Pemasukan \"Jual Emas\" (Rp 300.000) dicatat.",
-      "time": "2026-12-03T10:48:57.633Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx7fm2mw_f9v7h",
+      "id": "notif_mx7g00q2_72okn",
       "level": "success",
       "text": "Pemasukan \"Gaji Bapak\" (Rp 800.000) dicatat.",
-      "time": "2026-12-03T10:48:34.520Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx7fkppx_r62vf",
-      "level": "warning",
-      "text": "Pengeluaran \"Wisuda\" (Rp 130.000) dicatat.",
-      "time": "2026-12-03T10:47:31.125Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx7fk8f5_1vnt4",
-      "level": "warning",
-      "text": "Pengeluaran \"Hiburan\" (Rp 328.000) dicatat.",
-      "time": "2026-12-03T10:47:08.705Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx7fjovn_p6sv0",
-      "level": "warning",
-      "text": "Pengeluaran \"Wifi Rumah dan Paket Internet\" (Rp 413.000) dicatat.",
-      "time": "2026-12-03T10:46:43.379Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx7fj3kt_uxlf2",
-      "level": "warning",
-      "text": "Pengeluaran \"Perawatan\" (Rp 40.000) dicatat.",
-      "time": "2026-12-03T10:46:15.773Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx7figiu_nrix1",
-      "level": "warning",
-      "text": "Pengeluaran \"Bensin dan Kendaraan\" (Rp 320.000) dicatat.",
-      "time": "2026-12-03T10:45:45.894Z",
+      "time": "2026-12-03T10:59:25.226Z",
       "read": false
     }
   ]
