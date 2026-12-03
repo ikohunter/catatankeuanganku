@@ -46,6 +46,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx78jal7_0jq4f",
+      "type": "expense",
+      "category": "Hiburan & Sosial",
+      "title": "Sedekah puasa dan Hadiah",
+      "amount": 125000,
+      "date": "2026-02-14",
+      "note": ""
+    },
+    {
       "id": "tx_mx78hxj8_eco5q",
       "type": "expense",
       "category": "Kuota & Langganan",
@@ -178,6 +187,13 @@
   "emergencyFund": [],
   "backupHistory": [],
   "notifications": [
+    {
+      "id": "notif_mx78jal7_xyilm",
+      "level": "warning",
+      "text": "Pengeluaran \"Sedekah puasa dan Hadiah\" (Rp 125.000) dicatat.",
+      "time": "2026-12-03T07:30:27.547Z",
+      "read": false
+    },
     {
       "id": "notif_mx78hxj8_xyyf9",
       "level": "warning",
