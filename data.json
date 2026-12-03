@@ -47,6 +47,15 @@
   },
   "transactions": [
     {
+      "id": "tx_mx79zgl0_56355",
+      "type": "income",
+      "category": "Lainnya",
+      "title": "Dana TA",
+      "amount": 150000,
+      "date": "2026-06-03",
+      "note": ""
+    },
+    {
       "id": "tx_mx79wov2_itpzt",
       "type": "expense",
       "category": "Kesehatan",
@@ -554,6 +563,13 @@
   "backupHistory": [],
   "notifications": [
     {
+      "id": "notif_mx79zgl0_lkt9o",
+      "level": "success",
+      "text": "Pemasukan \"Dana TA\" (Rp 150.000) dicatat.",
+      "time": "2026-12-03T08:11:01.428Z",
+      "read": false
+    },
+    {
       "id": "notif_mx79wov2_vchv3",
       "level": "warning",
       "text": "Pengeluaran \"Kesehatan\" (Rp 39.000) dicatat.",
@@ -684,13 +700,6 @@
       "level": "warning",
       "text": "Pengeluaran \"Stand Hp, TWS DLL\" (Rp 711.000) dicatat.",
       "time": "2026-12-03T07:53:02.448Z",
-      "read": false
-    },
-    {
-      "id": "notif_mx79aduh_21s87",
-      "level": "warning",
-      "text": "Pengeluaran \"Obat dan Kebutuhan Kesehatan\" (Rp 85.000) dicatat.",
-      "time": "2026-12-03T07:51:31.481Z",
       "read": false
     }
   ]
