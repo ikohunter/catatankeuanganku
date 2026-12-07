@@ -1028,7 +1028,11 @@
       "note": ""
     }
   ],
-  "budgets": {},
+  "budgets": {
+    "2026-12": {
+      "Tempat Tinggal": 500000
+    }
+  },
   "savings": [
     {
       "id": "sav_mx7m8mg1_cji9l",
