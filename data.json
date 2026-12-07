@@ -1030,7 +1030,8 @@
   ],
   "budgets": {
     "2026-12": {
-      "Tempat Tinggal": 500000
+      "Tempat Tinggal": 500000,
+      "Hiburan & Sosial": 300000
     }
   },
   "savings": [
